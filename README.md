@@ -146,7 +146,7 @@ This package is part of the OpenArmX robotic platform ecosystem, developed for r
 
 | Contact           | Information                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| 📧 Email          | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com)                                                      |
+| 📧 Email          | [wangxunyue1@163.com](mailto:wangxunyue1@163.com)                                                      |
 | 📱 Phone / WeChat | +86-17746530375                                                                                              |
 | 🌐 Website        | [https://openarmx.com/](https://openarmx.com/)                                                               |
 | 🌐 Documentation  | [http://docs.openarmx.com/](http://docs.openarmx.com/)                                                               |
